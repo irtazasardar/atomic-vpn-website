@@ -1,0 +1,4 @@
+# IMPORTANT: Replace pub-XXXXXXXXXXXXXXXX below with your real Google AdMob
+# publisher ID (AdMob console -> Apps -> app-ads.txt gives your exact line).
+# This file must stay at the ROOT of your website: https://yourdomain/app-ads.txt
+google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
